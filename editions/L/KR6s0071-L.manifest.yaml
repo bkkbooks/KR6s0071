@@ -1,0 +1,806 @@
+canonical_identifier: bkk:krp/KR6s0071/L/v1
+canonical_location: https://kanripo.org/bkk/KR6s0071/L/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 御錄經海一滴
+  identifiers:
+    krp: KR6s0071
+    cbeta: L164n1669
+    cbeta_old_id: L164n1669
+    authorityid: CA0008256
+    json_key: L1669
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/L/L164/L164n1669.xml
+    old_id: L164n1669
+  edition:
+    short: L
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0071_000-L.yaml, hash: 'sha256:949e13b2364463309bd89c6535dbd0626249481d6cd73e6aa78492204aa7a00f'}
+  - {seq: 1, filename: KR6s0071_001-L.yaml, hash: 'sha256:816c82b306ff9c600858dc4e50855acfa6e06f97d6c6379ff6a9704b0e7e7883'}
+  - {seq: 2, filename: KR6s0071_002-L.yaml, hash: 'sha256:d59a967a706fa1e70ec903579fef87a640ec2d10ca157d2ea37f53c899dd910b'}
+  - {seq: 3, filename: KR6s0071_003-L.yaml, hash: 'sha256:835e61d312f856d4c8a74e5de6b016f369e9f157159f35c6574d725c6e49b4d8'}
+  - {seq: 4, filename: KR6s0071_004-L.yaml, hash: 'sha256:fe417795b28b51b85ad505737e3c5f823760e453fff255b1bbde2ede7ca8e2a2'}
+  - {seq: 5, filename: KR6s0071_005-L.yaml, hash: 'sha256:0dbef03d2a3da205449c437f5c33997014a76cacd3f2ac390e2b1e783d41d6b9'}
+  - {seq: 6, filename: KR6s0071_006-L.yaml, hash: 'sha256:658c2a0c2418be3bc9a2fc5105128bc8ffcf8304d3af7a7a353dc37445a9e4af'}
+  - {seq: 7, filename: KR6s0071_007-L.yaml, hash: 'sha256:53865616e52503f2861f4e0aa8dc9606036855e0dfcb28bbb43e3f65967fa4d4'}
+  - {seq: 8, filename: KR6s0071_008-L.yaml, hash: 'sha256:436af138eb8edde64efda9419cc140288f0d8d3184e0ef333494a323ab631602'}
+  - {seq: 9, filename: KR6s0071_009-L.yaml, hash: 'sha256:cdf8f4ffc4b6e376775997ff44211f36f950b158ab28a07aaff616ca03760d7e'}
+  - {seq: 10, filename: KR6s0071_010-L.yaml, hash: 'sha256:682823a84af254f4dd7c0344c8e76f9258b86a0e3aee91a7d2c9c651eb14a85d'}
+  - {seq: 11, filename: KR6s0071_011-L.yaml, hash: 'sha256:f41b0344eaa9a0315b9d001b42636bcad7c316ba2116f07a3cac2cb8e1210102'}
+  - {seq: 12, filename: KR6s0071_012-L.yaml, hash: 'sha256:615533f04ef39fb56ae0b634d03cbfb6260590f21ab69f89379f1ce7182c2e7f'}
+  - {seq: 13, filename: KR6s0071_013-L.yaml, hash: 'sha256:54488455ef58d3725c109ed45643e098c74378793434c3bcd3b4866ae2403cb6'}
+  - {seq: 14, filename: KR6s0071_014-L.yaml, hash: 'sha256:11cfe0cb0d3fe46043afa0078fef9539430999f9b0aa0756e606daf507f99b0e'}
+  - {seq: 15, filename: KR6s0071_015-L.yaml, hash: 'sha256:f6251eaf8ca6ce0da96184f9c0594ae404f237c4fe3a49ff717627bd6c4564c2'}
+  - {seq: 16, filename: KR6s0071_016-L.yaml, hash: 'sha256:33409f104e632256c036dc72cb3915df9b7e43bd1944821d0f7d04427824ce4e'}
+  - {seq: 17, filename: KR6s0071_017-L.yaml, hash: 'sha256:a94d62aee2ae9c102d86afbaec59f97d450f524c38ea121a638ca55b24bb6628'}
+  - {seq: 18, filename: KR6s0071_018-L.yaml, hash: 'sha256:352cb52ffa1c35e75d794cf44a7c60af6548bcfa27effad002c4a8346a749e14'}
+  - {seq: 19, filename: KR6s0071_019-L.yaml, hash: 'sha256:6bd3883a365a145b1cb3becc757002933fac602e9f1a0bb089ccfc71bdddd908'}
+  - {seq: 20, filename: KR6s0071_020-L.yaml, hash: 'sha256:0e2b1634d7a961d2ffd936b53ea58c12da25e7197127876a4f66a03fd3a90b82'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6s0071_000-L.markers.yaml, hash: 'sha256:9d4ad71c65149640bebf96bdb85bf7184361c878f6f3f3c62212d207289cba90'}
+  - {seq: 1, role: markers, filename: assets/KR6s0071_001-L.markers.yaml, hash: 'sha256:00ff663b1c7767b4ba9822596a696c7ee9d50a91052e6894cc334fc18293032e'}
+  - {seq: 2, role: markers, filename: assets/KR6s0071_002-L.markers.yaml, hash: 'sha256:b4790494855f137aeb0151872b47542fda4c91df64643c6362b57986af21374a'}
+  - {seq: 3, role: markers, filename: assets/KR6s0071_003-L.markers.yaml, hash: 'sha256:7f3a06046002fe3a6312b3c968ef0c455c1907d230cffb0e2a6ce38c88a67132'}
+  - {seq: 4, role: markers, filename: assets/KR6s0071_004-L.markers.yaml, hash: 'sha256:ac91b031c681f5bcaeea75c33efb69296ce03fe20b6b7f8d565e658486e84df5'}
+  - {seq: 5, role: markers, filename: assets/KR6s0071_005-L.markers.yaml, hash: 'sha256:0d64c0957f291a720f1157ea1091c7c57b4a9ca35b210db8e5df4370d46f917b'}
+  - {seq: 6, role: markers, filename: assets/KR6s0071_006-L.markers.yaml, hash: 'sha256:7c698479a3585123b189858332f156e5425cab303cbe6103993444445aad27b7'}
+  - {seq: 7, role: markers, filename: assets/KR6s0071_007-L.markers.yaml, hash: 'sha256:e976599599ea3cc434c081b43cc8966ec788b157850b96e467925aca950c5450'}
+  - {seq: 8, role: markers, filename: assets/KR6s0071_008-L.markers.yaml, hash: 'sha256:b1458aa77cd1e8564bcddaf956657555321d5b5f70b87fddac1eefd9ab328730'}
+  - {seq: 9, role: markers, filename: assets/KR6s0071_009-L.markers.yaml, hash: 'sha256:69036dfaa650443a20d7e92d21b5185045fdf6763f4934faabf14b376bd2121f'}
+  - {seq: 10, role: markers, filename: assets/KR6s0071_010-L.markers.yaml, hash: 'sha256:9e0face8aecf43ba8ba6b8c7c1e910821c17609426f585f545f796bcd634fcab'}
+  - {seq: 11, role: markers, filename: assets/KR6s0071_011-L.markers.yaml, hash: 'sha256:db040945434c051b669a183515545f90ce1a4f85b61484184cde865bc5c3067c'}
+  - {seq: 12, role: markers, filename: assets/KR6s0071_012-L.markers.yaml, hash: 'sha256:89878338d4f52efaf22867d485f42b0ccefd2f80cb8819d201528c63ff3ab5e9'}
+  - {seq: 13, role: markers, filename: assets/KR6s0071_013-L.markers.yaml, hash: 'sha256:9924154457a6dc08caedb4e6053e52b78158b2e361ed7a283648d0785c49ffe0'}
+  - {seq: 14, role: markers, filename: assets/KR6s0071_014-L.markers.yaml, hash: 'sha256:9d3d15bc291a51cc4f81d455a38c4aaeebaaaa69d950bd7be3fee3ef863668f3'}
+  - {seq: 15, role: markers, filename: assets/KR6s0071_015-L.markers.yaml, hash: 'sha256:d7b26e363462ad447c0838b04c07168404d049a88706995a2057f533ac8b597c'}
+  - {seq: 16, role: markers, filename: assets/KR6s0071_016-L.markers.yaml, hash: 'sha256:4692c5ab1798e4a05ed801f6639bcc2d8fb09fa3decaaefbbfcd8866a3cfc3f2'}
+  - {seq: 17, role: markers, filename: assets/KR6s0071_017-L.markers.yaml, hash: 'sha256:1af34f34252bf56feef5460daf88c6f327c2408d05419dfbf58384773e9c5559'}
+  - {seq: 18, role: markers, filename: assets/KR6s0071_018-L.markers.yaml, hash: 'sha256:3ae57ced9188f6e9a383809ea88355f0adad35e6f80a4272d32fecfd25c802db'}
+  - {seq: 19, role: markers, filename: assets/KR6s0071_019-L.markers.yaml, hash: 'sha256:41426000e475819b089262d82aac70eb2e660d69f9061338943fb444045ff5d9'}
+  - {seq: 20, role: markers, filename: assets/KR6s0071_020-L.markers.yaml, hash: 'sha256:36f92bc94849e7053c18af80c8ebaed4a3751d1669bfa6df3261a95e8813671b'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6s0071_L_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0071_L_000-mulu-2
+    span:
+    - front
+    - 2424
+    - 2424
+  label: 總目
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0071_L_000-mulu-3
+    span:
+    - front
+    - 2559
+    - 2559
+  label: 淨口真言　頂禮　歸依　開經偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0071_L_001-juan-start
+    span:
+    - body
+    - 0
+    - 6281
+  label: 御錄經海一滴卷之一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0071_L_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 圓覺經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0071_L_001-mulu-2
+    span:
+    - body
+    - 4422
+    - 4422
+  label: 金剛經
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0071_L_002-juan-start
+    span:
+    - body
+    - 0
+    - 9597
+  label: 御錄經海一滴卷之二　　　　　　見二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0071_L_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 楞嚴經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0071_L_003-juan-start
+    span:
+    - body
+    - 0
+    - 14613
+  label: 御錄經海一滴卷之三　　　　　　見三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0071_L_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 維摩經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0071_L_003-mulu-2
+    span:
+    - body
+    - 6
+    - 6
+  label: 佛國品第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0071_L_003-mulu-3
+    span:
+    - body
+    - 547
+    - 547
+  label: 方便品第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0071_L_003-mulu-4
+    span:
+    - body
+    - 852
+    - 852
+  label: 弟子品第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0071_L_003-mulu-5
+    span:
+    - body
+    - 2900
+    - 2900
+  label: 菩薩品第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0071_L_003-mulu-6
+    span:
+    - body
+    - 4110
+    - 4110
+  label: 文殊師利問疾品第五
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0071_L_003-mulu-7
+    span:
+    - body
+    - 5549
+    - 5549
+  label: 不思議品第六
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0071_L_003-mulu-8
+    span:
+    - body
+    - 6670
+    - 6670
+  label: 觀眾生品第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0071_L_003-mulu-9
+    span:
+    - body
+    - 8579
+    - 8579
+  label: 佛道品第八
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0071_L_003-mulu-10
+    span:
+    - body
+    - 9229
+    - 9229
+  label: 入不二法門品第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0071_L_003-mulu-11
+    span:
+    - body
+    - 9947
+    - 9947
+  label: 香積佛品第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0071_L_003-mulu-12
+    span:
+    - body
+    - 11258
+    - 11258
+  label: 菩薩行品第十一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0071_L_003-mulu-13
+    span:
+    - body
+    - 12611
+    - 12611
+  label: 見阿閦佛品第十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0071_L_003-mulu-14
+    span:
+    - body
+    - 13359
+    - 13359
+  label: 法供養品第十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0071_L_003-mulu-15
+    span:
+    - body
+    - 14191
+    - 14191
+  label: 囑累品第十四
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6s0071_L_004-juan-start
+    span:
+    - body
+    - 0
+    - 5399
+  label: 御錄經海一滴卷之四　　　　　　見四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6s0071_L_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 文殊說般若經
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6s0071_L_004-mulu-2
+    span:
+    - body
+    - 3262
+    - 3262
+  label: 仁王護國經
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0071_L_005-juan-start
+    span:
+    - body
+    - 0
+    - 9956
+  label: 御錄經海一滴卷之五　　　　　　見五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0071_L_005-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 思益經
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0071_L_006-juan-start
+    span:
+    - body
+    - 0
+    - 13540
+  label: 御錄經海一滴卷之六　　　　　　見六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0071_L_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 菴提遮女經
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0071_L_006-mulu-2
+    span:
+    - body
+    - 1645
+    - 1645
+  label: 楞伽經
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0071_L_007-juan-start
+    span:
+    - body
+    - 0
+    - 11360
+  label: 御錄經海一滴卷之七　　　　　　見七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0071_L_007-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 入法界體性經
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0071_L_007-mulu-2
+    span:
+    - body
+    - 2037
+    - 2037
+  label: 佛說智印經
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0071_L_007-mulu-3
+    span:
+    - body
+    - 2850
+    - 2850
+  label: 善住意所問經
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0071_L_008-juan-start
+    span:
+    - body
+    - 0
+    - 12024
+  label: 御錄經海一滴卷之八　　　　　　見八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0071_L_008-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 金剛手經
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0071_L_009-juan-start
+    span:
+    - body
+    - 0
+    - 15008
+  label: 御錄經海一滴卷之九　　　　　　見九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0071_L_009-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 解深密經
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0071_L_009-mulu-2
+    span:
+    - body
+    - 5481
+    - 5481
+  label: 大乘千缽經
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0071_L_010-juan-start
+    span:
+    - body
+    - 0
+    - 12474
+  label: 御錄經海一滴卷之十　　　　　　見十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0071_L_010-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 持世經
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0071_L_010-mulu-2
+    span:
+    - body
+    - 3
+    - 3
+  label: 四利品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0071_L_010-mulu-3
+    span:
+    - body
+    - 2275
+    - 2275
+  label: 五陰品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0071_L_010-mulu-4
+    span:
+    - body
+    - 5330
+    - 5330
+  label: 十八性品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0071_L_010-mulu-5
+    span:
+    - body
+    - 7375
+    - 7375
+  label: 十二入品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0071_L_010-mulu-6
+    span:
+    - body
+    - 8355
+    - 8355
+  label: 十二因緣品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0071_L_010-mulu-7
+    span:
+    - body
+    - 10020
+    - 10020
+  label: 八聖道分品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0071_L_010-mulu-8
+    span:
+    - body
+    - 11007
+    - 11007
+  label: 世間出世間品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0071_L_010-mulu-9
+    span:
+    - body
+    - 11581
+    - 11581
+  label: 有為無為法品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0071_L_010-mulu-10
+    span:
+    - body
+    - 12172
+    - 12172
+  label: 囑累品
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0071_L_011-juan-start
+    span:
+    - body
+    - 0
+    - 7250
+  label: 御錄經海一滴卷之十一　　　　　機一
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0071_L_011-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 心地觀經
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0071_L_011-mulu-2
+    span:
+    - body
+    - 4578
+    - 4578
+  label: 無量義經
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0071_L_012-juan-start
+    span:
+    - body
+    - 0
+    - 12791
+  label: 御錄經海一滴卷之十二　　　　　機二
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0071_L_012-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 妙法蓮華經
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6s0071_L_013-juan-start
+    span:
+    - body
+    - 0
+    - 6634
+  label: 御錄經海一滴卷之十三　　　　　機三
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6s0071_L_013-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 涅槃經之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0071_L_014-juan-start
+    span:
+    - body
+    - 0
+    - 7884
+  label: 御錄經海一滴卷之十四　　　　　機四
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0071_L_014-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 涅槃經之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0071_L_015-juan-start
+    span:
+    - body
+    - 0
+    - 11090
+  label: 御錄經海一滴卷之十五　　　　　機五
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0071_L_015-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 涅槃經之三
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0071_L_016-juan-start
+    span:
+    - body
+    - 0
+    - 8174
+  label: 御錄經海一滴卷之十六　　　　　機六
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0071_L_016-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 涅槃經之四
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0071_L_017-juan-start
+    span:
+    - body
+    - 0
+    - 7503
+  label: 御錄經海一滴卷之十七　　　　　機七
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0071_L_017-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 涅槃經之五
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0071_L_018-juan-start
+    span:
+    - body
+    - 0
+    - 10321
+  label: 御錄經海一滴卷之十八　　　　　機八
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0071_L_018-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 涅槃經之六
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0071_L_019-juan-start
+    span:
+    - body
+    - 0
+    - 9478
+  label: 御錄經海一滴卷之十九　　　　　機九
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0071_L_019-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 涅槃經之七
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6s0071_L_020-juan-start
+    span:
+    - body
+    - 0
+    - 7261
+  label: 御錄經海一滴卷之二十　　　　　機十
+  type: juan
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6s0071_L_020-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 涅槃經之八
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6s0071_L_020-mulu-2
+    span:
+    - body
+    - 6069
+    - 6069
+  label: 御製大般涅槃經跋
+  type: mulu
+  level: 1
+hash: sha256:575bad46c6f3174ac6c1c3446165ec93e0c97f10a27b7925a3af579f629f1d5f

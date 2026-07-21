@@ -21,7 +21,7 @@ editions:
 - short: L
 assets:
   parts:
-  - {seq: 0, filename: KR6s0071_000.yaml, hash: 'sha256:8d05c2b44735ea989207bca5f72cd657adaf78f41a941b302cbf4616e87f6eb0'}
+  - {seq: 0, filename: KR6s0071_000.yaml, hash: 'sha256:4e54250243ba1dba53b612c460d9d8408029fcae2d0dde124d1b4150965c656c'}
   - {seq: 1, filename: KR6s0071_001.yaml, hash: 'sha256:51240840bd2f8d52943cd2ac4588716ffce87d375d824a459cca09c520f5fde4'}
   - {seq: 2, filename: KR6s0071_002.yaml, hash: 'sha256:bd500649826ee38d6207e9328eb5b934f26a947a555221f9214a61f13b8e7444'}
   - {seq: 3, filename: KR6s0071_003.yaml, hash: 'sha256:e2e2316ea15af37df90f2325b344ece9ee10b0521a9e1fb18886e2347bae90ba'}
@@ -43,7 +43,7 @@ assets:
   - {seq: 19, filename: KR6s0071_019.yaml, hash: 'sha256:a6dadb66bcd811b0e71df7d8b9e7076d207ad2a96f12efd8107fe27e4af09cd0'}
   - {seq: 20, filename: KR6s0071_020.yaml, hash: 'sha256:6949228c3b8a6fd5e1c89e4a84989c8eaa16cdd02049e1e59509cbea3447a40e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6s0071_000.markers.yaml, hash: 'sha256:17c1552118e7725869057be0d9dabe767e2a9502d6a0b798fb2af5c3a825ec19'}
+  - {seq: 0, role: markers, filename: assets/KR6s0071_000.markers.yaml, hash: 'sha256:7acdcaf16bf1079a68818ab077e1aebc1d2dc50dc427d05e00db754158a929f5'}
   - {seq: 1, role: markers, filename: assets/KR6s0071_001.markers.yaml, hash: 'sha256:4231b09b0ea315d8a3ba013675afbd0924ed123260bc851e064a9ca96535734b'}
   - {seq: 2, role: markers, filename: assets/KR6s0071_002.markers.yaml, hash: 'sha256:3808ee2b7b2d12a5d244ba4f3e11eeda56e0d4cfd9a930f7c3d5169b6890bbcb'}
   - {seq: 3, role: markers, filename: assets/KR6s0071_003.markers.yaml, hash: 'sha256:a3494986d929994a01e7998d8a55ddbcc876fd97d287d9e9c3aca02ac8a17c70'}
@@ -69,7 +69,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0071_L_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -79,7 +79,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0071_L_000-mulu-2
     span:
-    - front
+    - body
     - 2424
     - 2424
   label: 總目
@@ -89,7 +89,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0071_L_000-mulu-3
     span:
-    - front
+    - body
     - 2559
     - 2559
   label: 淨口真言　頂禮　歸依　開經偈
@@ -805,7 +805,7 @@ table_of_contents:
   label: 御製大般涅槃經跋
   type: mulu
   level: 1
-hash: sha256:afd2ad241a1f3c91208cb7c670802af75b59a2436d1eca082153ac7cc0f5f3c2
+hash: sha256:8a4def95b72c6f2ea2e8370bc222f02ea77afde74c08be3f5c5386f8b8abe217
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
